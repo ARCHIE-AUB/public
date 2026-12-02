@@ -1,1 +1,1 @@
-This is the public repository of the ERCL.
+This is the public repository of the ARCHIE lab.
